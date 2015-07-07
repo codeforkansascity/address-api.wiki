@@ -1,4 +1,5 @@
-# External Functions
+
+## External Facing Functions
 
 #### Get Address Info
 `getaddressinfo(string address)` 
