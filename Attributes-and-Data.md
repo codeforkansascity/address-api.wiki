@@ -35,6 +35,10 @@ This is a preliminary listing of Attributes and Data associated with each attrib
 - Political Districts
 - County APN
 
+### Historical Data
+(See Also Data Over Time)
+- Address Mergers
+
 ## Data Over Time
 Another major consideration is how to store past data and the source of the data. Since much of the data is volatile we need to identify which data changes frequently and which data will stay the same over long periods of time. Ideally we would store a snapshot of the data every x amount of months as well. Solutions discussed included dumping the data to an SVN and uploading it to github, a Google Drive, Socrates.
 
