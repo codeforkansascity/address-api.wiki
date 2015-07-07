@@ -1,8 +1,12 @@
-This is a list of proposed functions for the API and if they have been implemented yet
+This is a list of proposed functions for the API.
 
-### External Facing Functions
+## Questions
+Conventions for naming.
 
-- [ ] __Get Address Info__ `getaddressinfo(string address)` 
+## External Facing Functions
+
+### Get Address Info 
+`getaddressinfo(string address)` 
 
 _Example Usage:_
 
@@ -18,7 +22,7 @@ _Considerations:_
 
 Best method to Normalize the address?
 
-- [ ] __Get Addresses Within Range__
+### Get Addresses Within Range
 `getaddresseswithinrange(lat, long, radius)`
 
 _Example Usage:_
@@ -33,13 +37,13 @@ _Considerations:_
 
 What unit do we use for the radius and what shape? Should shape be defined?
 
-- [ ] __Get Addresses In__
+### Get Addresses In
 `getaddressesin('state or zip', 'city', 'street')`
 
 _Example Usage:_
 
 
-`getaddressesin('Kansas City', 'Kansas')`
+`getaddressesin('Kansas', 'Kansas City')`
 
 `getaddressesin('Missouri')` or `getaddressesin('64108')`
 
