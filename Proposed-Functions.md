@@ -1,9 +1,13 @@
 This is a list of proposed functions for the API.
 
-## Questions
-Conventions for naming.
+## Questions/ToDo
+- [ ] Conventions for naming, what do we want?
+- [ ] How to implement in a RESTful manor
+- [ ] Now to pass parameters
 
 ## External Facing Functions
+
+These are rough drafts meant to be changed.
 
 ### Normalize Address 
 `normalizeaddress(string address)` 
