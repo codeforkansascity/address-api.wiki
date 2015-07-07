@@ -5,6 +5,24 @@ Conventions for naming.
 
 ## External Facing Functions
 
+### Normalize Address 
+`normalizeaddress(string address)` 
+
+_Example Usage:_
+
+`normalizeaddress('210 W 19th Terr KCMO')`
+
+`normalizeaddress('210 West 19th Terrace, Kansas City, MO, 64083')`
+
+_Returns:_
+
+normalize address in json format
+
+_Considerations:_
+
+Should we have a normalizeStringAddress and normalizeAddress 
+where normalize address would take the parts of an address.
+
 ### Get Address Info 
 `getaddressinfo(string address)` 
 
