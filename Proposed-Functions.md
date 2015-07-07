@@ -2,9 +2,7 @@ This is a list of proposed functions for the API and if they have been implement
 
 ### External Facing Functions
 
-- [ ] __Get Address Info__
-
-`getaddressinfo(string address)` 
+- [ ] __Get Address Info__ `getaddressinfo(string address)` 
 
 _Example Usage:_
 
