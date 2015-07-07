@@ -5,6 +5,11 @@ This is a list of proposed functions for the API.
 - [ ] How to implement in a RESTful manor
 - [ ] Now to pass parameters
 
+## Inspiration
+
+* [cfapi](https://github.com/codeforamerica/cfapi)
+* [Census API](http://www.census.gov/data/developers/data-sets/Geocoding-services.html)
+
 ## External Facing Functions
 
 These are rough drafts meant to be changed.
