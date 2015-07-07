@@ -36,7 +36,6 @@ This is a preliminary listing of Attributes and Data associated with each attrib
 - County APN
 
 ### Historical Data
-(See Also Data Over Time)
 - Address Mergers
 
 ## Data Over Time
