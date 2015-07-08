@@ -3,7 +3,7 @@ This is a preliminary listing of Attributes and Data associated with each attrib
 ## Address Data
 
 ### Census
-They have a new [API](http://uscensusbureau.github.io/citysdk/)
+They have a new [API](http://uscensusbureau.github.io/citysdk/) and some [old docs](http://www.census.gov/data/developers/data-sets.html) about APIs
 - Block
 - Block Group
 - Census Tract
