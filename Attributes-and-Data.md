@@ -28,13 +28,15 @@ They have a new [API](http://uscensusbureau.github.io/citysdk/)
 - Council Dist
 - Zip 
 - Parcel 
-- Pin (APN) 
+ - Kiva Pin
+- Land Use Code
 
 ### Other Jurisdictions
 - Historic Preservation/property
 - Flood Plane
 - Political Districts
 - County APN
+- Owner
 
 ### Historical Data
 - Address Mergers
@@ -45,9 +47,9 @@ Another major consideration is how to store past data and the source of the data
 ## Data Not Specific to one Address
 Some data is not associated with a specific address but is considered useful to have.
 
-### Unassociated Data
-- Zoning Code Definitions
-
-### Metadata
-- Source of Data
-- Date and Time of Data Retrieval
+- Owner Data
+- Unassociated Data
+ - Zoning Code Definitions
+- Metadata
+ - Source of Data
+ - Date and Time of Data Retrieval
