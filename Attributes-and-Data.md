@@ -31,11 +31,16 @@ They have a new [API](http://uscensusbureau.github.io/citysdk/)
  - Kiva Pin
 - Land Use Code
 
+### County
+- Liens
+ - Tax
+ - Mechanic
+- APN
+
 ### Other Jurisdictions
 - Historic Preservation/property
 - Flood Plane
 - Political Districts
-- County APN
 - Owner
 
 ### Historical Data
@@ -48,6 +53,8 @@ Another major consideration is how to store past data and the source of the data
 Some data is not associated with a specific address but is considered useful to have.
 
 - Owner Data
+ - Name
+ - Address?
 - Unassociated Data
  - Zoning Code Definitions
 - Metadata
