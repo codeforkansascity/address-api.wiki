@@ -3,7 +3,8 @@ This is a preliminary listing of Attributes and Data associated with each attrib
 ## Address Data
 
 ### Census
-They have a new [API](http://uscensusbureau.github.io/citysdk/) and some [old docs](http://www.census.gov/data/developers/data-sets.html) about APIs
+They have a new [API](http://uscensusbureau.github.io/citysdk/) and some [old docs](http://www.census.gov/data/developers/data-sets.html) about APIs.  
+Also of interest will be the Census Bureau [Relationship Files](http://www.census.gov/geo/maps-data/data/relationship.html) which include the relationship of Census tabulation geography to zip code.
 - Block
 - Block Group
 - Census Tract
