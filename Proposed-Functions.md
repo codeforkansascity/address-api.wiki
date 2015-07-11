@@ -10,6 +10,7 @@ This is a list of proposed functions for the API.
 * [cfapi](https://github.com/codeforamerica/cfapi)
 * [Census API](http://www.census.gov/data/developers/data-sets/Geocoding-services.html)
 * [GitHub API Pagination](https://developer.github.com/guides/traversing-with-pagination/)
+* [Best Practices for Designing a Pragmatic Restful API](http://www.vinaysahni.com/best-practices-for-a-pragmatic-restful-api)
 
 ## External Facing Functions
 
