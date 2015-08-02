@@ -45,11 +45,11 @@ output of the request is in JSON.
 | square_feet  |  "4123.794" |  Square Feet |
 | acres  |  "0.095" |  |
 | perimeter  |  "335.872" |  |
-| year_built  |  "" |  |
-| living_area  |  "" |  |
+| year_built  |  "" | Year Built |
+| living_area  |  "" | Living Area |
 | tax_neighborhood_code  |  "9941" |  |
 | parcel_area_sf  |  "4303" |  |
-| propert_class_pca_code  |  "2010" |  |
+| propert_class_pca_code  |  "2010" | Property Code?? |
 | landuse_type  |  "2245" |  |
 | market_value  |  "3971" | Market Value |
 | taxabl_evalue  |  "1271" |  Taxable Value |
@@ -64,8 +64,6 @@ Extra Fields from the Jackson County MO Data Request
   *  Liens / Encumbrances,
   *  TIF / Exemption & Abatements,
   *  Assessed Land / Improvement,
-  *  Year Built,
-  *  Living Area,
   *  Tax Code,
-  *  Property Code,
+  *  Property Code ??
 
