@@ -75,6 +75,7 @@ The following is what is returned for a good call from the above for examples
         "city_classification":"M1-5",
         "city_sub_class" :"M1",
         "city_nighborhood":"",
+        "city_council_district":"4",
         "county_id":"JA29520250800000000",
         "census_block_2010_name":"Block 1017",
         "census_block_2010_id" :"1017",
