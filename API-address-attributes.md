@@ -36,6 +36,15 @@ The following example is for Kansas City, MO, KIVA PIN `124911`
 http://api.codeforkc.org//address-attributes-city-id/V0/124911?city=KANSAS%20CITY&state=MO
 ````
 
+## Neighborhood ID `address-by-neighborhood`
+The Address By Neighborhood ID is the unique ID for all addresses within a particular neighborhood.
+
+The following example is for the neighborhood of 'Kirkside`
+
+````
+http://api.codeforkc.org//address-by-neighborhood/V0/Kirkside?city=&state=mo
+````
+
 ## County Address ID `address-attributes-county-id`
 The County Address ID is the unique ID for an address within the County.
 
