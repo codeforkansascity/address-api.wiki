@@ -15,7 +15,7 @@ Street address without City and State.
 The following example is for `210 W 19TH TER` in Kansas City, MO
 
 ````
-http://api.codeforkc.org//address-attributes/V0/210%20W%2019TH%20TER?city=Kansas%20City&state=mo
+http://dev-api.codeforkc.org//address-attributes/V0/210%20W%2019TH%20TER?city=Kansas%20City&state=mo
 ````
 
 ## Address ID `address-attributes-id`
@@ -24,7 +24,7 @@ The Address ID is the unique ID for an address in the Address API
 The following example is for `25087`
 
 ````
-http://api.codeforkc.org//address-attributes-id/V0/25087?city=KANSAS%20CITY&state=MO
+http://dev-api.codeforkc.org//address-attributes-id/V0/25087?city=KANSAS%20CITY&state=MO
 ````
 
 ## City Address ID `address-attributes-city-id`
@@ -33,7 +33,7 @@ The City Address ID is the unique ID for an address within the City.
 The following example is for Kansas City, MO, KIVA PIN `124911`
 
 ````
-http://api.codeforkc.org//address-attributes-city-id/V0/124911?city=KANSAS%20CITY&state=MO
+http://dev-api.codeforkc.org//address-attributes-city-id/V0/124911?city=KANSAS%20CITY&state=MO
 ````
 
 ## Neighborhood ID `address-by-neighborhood`
@@ -42,7 +42,7 @@ The Address By Neighborhood ID is the unique ID for all addresses within a parti
 The following example is for the neighborhood of 'Kirkside`
 
 ````
-http://api.codeforkc.org//address-by-neighborhood/V0/Kirkside?city=&state=mo
+http://dev-api.codeforkc.org//address-by-neighborhood/V0/Kirkside?city=&state=mo
 ````
 
 ## County Address ID `address-attributes-county-id`
@@ -51,7 +51,7 @@ The County Address ID is the unique ID for an address within the County.
 The following example is for `JA29520250800000000`
 
 ````
-http://api.codeforkc.org//address-attributes-county-id/V0/JA29520250800000000?city=KANSAS%20CITY&state=MO
+http://dev-api.codeforkc.org//address-attributes-county-id/V0/JA29520250800000000?city=KANSAS%20CITY&state=MO
 ````
 
 
