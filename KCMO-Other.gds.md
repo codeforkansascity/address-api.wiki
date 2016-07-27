@@ -18,7 +18,6 @@ authendate      | character varying             |
 annexationtype  | integer                       |  
 sub_year        | character varying             |  
 lastupdate      | timestamp with time zone      |  
---------------- + ----------------------------- |
 
 ````
 select ogc_fid, sq_miles, ordnum, ordacres, acres, annexation_year, effectdate, authendate, annexationtype, sub_year, lastupdate from public.annexations limit 10;
@@ -26,7 +25,7 @@ select ogc_fid, sq_miles, ordnum, ordacres, acres, annexation_year, effectdate, 
 ````
 
 -------- | -------- | ------ | -------- | -------- | --------------- | ---------- | ---------- | -------------- | -------- | -----------
- ogc_fid | sq_miles | ordnum | ordacres |  acres   | annexation_year | effectdate | authendate | annexationtype | sub_year | lastupdate 
+ogc_fid | sq_miles | ordnum | ordacres |  acres   | annexation_year | effectdate | authendate | annexationtype | sub_year | lastupdate 
 -------- | -------- | ------ | -------- | -------- | --------------- | ---------- | ---------- | -------------- | -------- | -----------
        1 |     1.04 |        |        0 |   666.95 |            1853 |            |            |              1 |          | 
        2 |      2.8 |        |        0 |  1794.56 |            1859 |            |            |              1 |          | 
@@ -41,9 +40,9 @@ select ogc_fid, sq_miles, ordnum, ordacres, acres, annexation_year, effectdate, 
 
 # areaplanboundaries
 
-------------- | ------------------------------+
-    Column    |             Type              |
-------------- | ------------------------------+
+------------- | ------------------------------ |
+Column    |             Type              
+------------- | ------------------------------ |
  ogc_fid      | integer                       |
  wkb_geometry | geometry(MultiPolygon,900914) | 
  name         | character varying             | =
