@@ -5,7 +5,6 @@ Geometry: Multi Polygon
 
 Temp Table Name: public.annexations
 
-| --------------- | ----------------------------- |
 | field           | type                          |
 | --------------- | ----------------------------- |
 | id              | integer                       |
