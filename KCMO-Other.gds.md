@@ -5,20 +5,20 @@ Geometry: Multi Polygon
 
 Temp Table Name: public.annexations
 
-| --------------- | ----------------------------- 
-| field           | type                          
-| --------------- | ----------------------------- 
-| id              | integer                       
-| sq_miles        | double precision                
-| ordnum          | character varying               
-| ordacres        | double precision                
-| acres           | double precision                
-| annexation_year | integer                         
-| effectdate      | character varying               
-| authendate      | character varying               
-| annexationtype  | integer                         
-| sub_year        | character varying               
-| lastupdate      | timestamp with time zone        
+| --------------- | ----------------------------- |
+| field           | type                          |
+| --------------- | ----------------------------- |
+| id              | integer                       |
+| sq_miles        | double precision               | 
+| ordnum          | character varying               |
+| ordacres        | double precision                |
+| acres           | double precision                |
+| annexation_year | integer                         |
+| effectdate      | character varying               |
+| authendate      | character varying               |
+| annexationtype  | integer                         |
+| sub_year        | character varying               |
+| lastupdate      | timestamp with time zone        |
 
 ````
 select ogc_fid, sq_miles, ordnum, ordacres, acres, annexation_year, effectdate, authendate, annexationtype, sub_year, lastupdate from public.annexations limit 10;
