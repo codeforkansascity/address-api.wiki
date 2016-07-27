@@ -1,5 +1,31 @@
 ## Annexations
 
+# vacantparcels
+
+|     Column    |            Type             | 
+| ------------- | --------------------------- |
+|  ogc_fid      | integer                     |
+|  wkb_geometry | geometry(MultiPolygon,4326) | 
+|  kivapin      | character varying           | 
+|  apn          | character varying           | 
+|  address      | character varying           | 
+|  addr         | integer                     | 
+|  fraction     | character varying           | 
+|  prefix       | character varying           | 
+|  street       | character varying           | 
+|  street_type  | character varying           | 
+|  suite        | character varying           | 
+|  own_name     | character varying           | 
+|  own_addr     | character varying           | 
+|  own_city     | character varying           | 
+|  own_state    | character varying           | 
+|  own_zip      | character varying           | 
+|  zoning       | character varying           | 
+|  shape_length | double precision            | 
+|  shape_area   | double precision            | 
+
+
+
 
 # capitalprojects
 
