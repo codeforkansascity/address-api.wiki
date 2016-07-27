@@ -1,82 +1,4 @@
 ## Annexations
-
-# vacantparcels
-
-|     Column    |            Type             | 
-| ------------- | --------------------------- |
-|  ogc_fid      | integer                     |
-|  wkb_geometry | geometry(MultiPolygon,4326) | 
-|  kivapin      | character varying           | 
-|  apn          | character varying           | 
-|  address      | character varying           | 
-|  addr         | integer                     | 
-|  fraction     | character varying           | 
-|  prefix       | character varying           | 
-|  street       | character varying           | 
-|  street_type  | character varying           | 
-|  suite        | character varying           | 
-|  own_name     | character varying           | 
-|  own_addr     | character varying           | 
-|  own_city     | character varying           | 
-|  own_state    | character varying           | 
-|  own_zip      | character varying           | 
-|  zoning       | character varying           | 
-|  shape_length | double precision            | 
-|  shape_area   | double precision            | 
-
-
-
-
-# capitalprojects
-
-
-|          Column          |             Type              |
-| ------------------------ | ----------------------------- |
-|  ogc_fid                 | integer                       |
-|  wkb_geometry            | geometry(MultiPolygon,900914) |
-|  project_id              | character varying             |
-|  status                  | character varying             | =
-|  construction_start      | timestamp with time zone      | =
-|  current_phase           | character varying             | =
-|  owning_department       | character varying             | =
-|  address                 | character varying             |
-|  city                    | character varying             |
-|  state                   | character varying             |
-|  zip_code                | character varying             |
-|  contact                 | character varying             | =
-|  contact_email           | character varying             |
-|  contact_phone           | character varying             |
-|  substantial_completion  | timestamp with time zone      |
-|  constructing_department | character varying             |
-|  jurisdiction            | character varying             | =
-|  total_budget            | integer                       | =
-|  percent_complete        | integer                       |
-|  lastupdate              | timestamp with time zone      |
-|  display                 | character varying             |
-|  project_name            | character varying             |
-|  project_status          | character varying             |
-|  budget_source           | character varying             |
-|  project_scope           | character varying             |
-|  council_district        | character varying             |
-|  type                    | character varying             |
-|  shape_length            | double precision              |
-|  shape_area              | double precision              |
-
-# capitalprojects__attach
-
-| ------------- | ----------------- |
-|     Column    |       Type        |
-| ------------- | ----------------- |
-|  ogc_fid      | integer           |
-|  rel_objectid | integer           |
-|  content_type | character varying |
-|  att_name     | character varying |
-|  data_size    | integer           |
-|  data         | bytea             |
-
-
-
-
 Layer name: Annexations
 
 Geometry: Multi Polygon
@@ -117,7 +39,6 @@ select ogc_fid, sq_miles, ordnum, ordacres, acres, annexation_year, effectdate, 
 
 # areaplanboundaries
 
-| ------------- | ------------------------------ |
 | Column    |             Type              
 | ------------- | ------------------------------ |
 |  ogc_fid      | integer                       |
@@ -155,9 +76,8 @@ SELECT name, implement, acres, planurltext, notes from areaplanboundaries limit 
 
 # capitalprojects
 
-| ------------------------ | ------------------------------+
 |          Column          |             Type              | 
-| ------------------------ | ------------------------------+
+| ------------------------ | ----------------------------- |
 |  ogc_fid                 | integer                       |
 |  wkb_geometry            | geometry(MultiPolygon,900914) | 
 |  project_id              | character varying             | 
@@ -187,4 +107,587 @@ SELECT name, implement, acres, planurltext, notes from areaplanboundaries limit 
 |  type                    | character varying             | 
 |  shape_length            | double precision              | 
 |  shape_area              | double precision              | 
+
+# capitalprojects__attach
+
+|     Column    |       Type        | 
+| ------------- | ----------------- |
+|  ogc_fid      | integer           |
+|  rel_objectid | integer           | 
+|  content_type | character varying | 
+|  att_name     | character varying | 
+|  data_size    | integer           | 
+|  data         | bytea             | 
+
+# citylimit
+
+|     Column    |             Type              |  
+| ------------- | ----------------------------- |
+|  ogc_fid      | integer                       |
+|  wkb_geometry | geometry(MultiPolygon,900914) | 
+|  lastupdate   | timestamp with time zone      | 
+|  shape_length | double precision              | 
+|  shape_area   | double precision              | 
+
+# councildistricts
+
+|        Column        |             Type              |
+| -------------------- | ----------------------------- |
+|  ogc_fid             | integer                       |
+|  wkb_geometry        | geometry(MultiPolygon,900914) | 
+|  district            | character varying             | 
+|  acres               | double precision              | 
+|  lastupdate          | timestamp with time zone      | 
+|  districtordinal     | character varying             | 
+|  districtordinalabbr | character varying             | 
+|  indistrict          | character varying             | 
+|  indistricttitle     | character varying             | 
+|  atlarge             | character varying             | 
+|  atlargetitle        | character varying             | 
+|  shape_length        | double precision              | 
+|  shape_area          | double precision              | 
+
+# councildistricts_2001
+
+|     Column    |             Type              | 
+| ------------- | ----------------------------- |
+|  ogc_fid      | integer                       |
+|  wkb_geometry | geometry(MultiPolygon,900914) | 
+|  district     | character varying             | 
+|  acres        | double precision              | 
+|  ord_no       | character varying             | 
+|  lastupdate   | timestamp with time zone      | 
+|  shape_length | double precision              | 
+|  shape_area   | double precision              | 
+
+# councildistricts_2010
+
+|     Column    |             Type              | 
+| ------------- | ----------------------------- |
+|  ogc_fid      | integer                       |
+|  wkb_geometry | geometry(MultiPolygon,900914) | 
+|  district     | character varying             | 
+|  acres        | double precision              | 
+|  ord_no       | character varying             | 
+|  lastupdate   | timestamp with time zone      | 
+|  shape_length | double precision              | 
+|  shape_area   | double precision              | 
+
+# countyboundary
+
+|     Column    |             Type              |
+| ------------- | ----------------------------- |
+|  ogc_fid      | integer                       |
+|  wkb_geometry | geometry(MultiPolygon,900914) | 
+|  countyname   | character varying             | 
+|  countycode   | character varying             | 
+|  statecode    | character varying             | 
+|  statename    | character varying             | 
+|  stateabbrev  | character varying             | 
+|  lastupdate   | timestamp with time zone      | 
+|  shape_length | double precision              | 
+|  shape_area   | double precision              | 
+
+# federalhomeloanbankareas
+
+|     Column    |             Type              |
+| ------------- | ----------------------------- | 
+|  ogc_fid      | integer                       |
+|  wkb_geometry | geometry(MultiPolygon,900914) | 
+|  areaname     | character varying             | 
+|  description  | character varying             | 
+|  shape_length | double precision              | 
+|  shape_area   | double precision              | 
+
+# greenimpactzone
+
+|     Column    |             Type              | 
+| ------------- | ----------------------------- |
+|  ogc_fid      | integer                       |
+|  wkb_geometry | geometry(MultiPolygon,900914) | 
+|  lastupdate   | timestamp with time zone      | 
+|  shape_length | double precision              | 
+|  shape_area   | double precision              | 
+
+# incentivecommunityimprove
+
+|     Column    |             Type              | 
+| ------------- | ----------------------------- |
+|  ogc_fid      | integer                       |
+|  wkb_geometry | geometry(MultiPolygon,900914) | 
+|  name         | character varying             | 
+|  ordnum       | character varying             | 
+|  cid_id       | integer                       | 
+|  lastupdate   | timestamp with time zone      | 
+|  shape_length | double precision              | 
+|  shape_area   | double precision              | 
+
+# incentiveenterprisezones
+
+|     Column    |             Type              | 
+| ------------- | ----------------------------- |
+|  ogc_fid      | integer                       |
+|  wkb_geometry | geometry(MultiPolygon,900914) | 
+|  zone_name    | character varying             | 
+|  lastupdate   | timestamp with time zone      | 
+|  shape_length | double precision              | 
+|  shape_area   | double precision              | 
+
+# incentivenbhdimprovedistrict
+
+|     Column    |             Type              | 
+| ------------- | ----------------------------- |
+|  ogc_fid      | integer                       |
+|  wkb_geometry | geometry(MultiPolygon,900914) | 
+|  name         | character varying             | 
+|  ord_num      | character varying             | 
+|  ord_name     | character varying             | 
+|  lastupdate   | timestamp with time zone      | 
+|  shape_length | double precision              | 
+|  shape_area   | double precision              | 
+
+# incentivenbhdimproveprogram
+
+|     Column    |             Type              | 
+| ------------- | ----------------------------- | 
+|  ogc_fid      | integer                       |
+|  wkb_geometry | geometry(MultiPolygon,900914) | 
+|  name         | character varying             | 
+|  boundary     | character varying             | 
+|  lastupdate   | timestamp with time zone      | 
+|  shape_length | double precision              | 
+|  shape_area   | double precision              | 
+
+# incentiveplannedindustrialexp
+
+|     Column    |             Type              | 
+| ------------- | ----------------------------- |
+|  ogc_fid      | integer                       |
+|  wkb_geometry | geometry(MultiPolygon,900914) | 
+|  name         | character varying             | 
+|  ordnum       | character varying             | 
+|  lastupdate   | timestamp with time zone      | 
+|  shape_length | double precision              | 
+|  shape_area   | double precision              | 
+
+# incentivetaxincrementfinancing
+
+|     Column    |             Type              | 
+| ------------- | ----------------------------- |
+|  ogc_fid      | integer                       |
+|  wkb_geometry | geometry(MultiPolygon,900914) | 
+|  name         | character varying             | 
+|  ordnum       | character varying             | 
+|  status       | character varying             | 
+|  amendment    | character varying             | 
+|  lastupdate   | timestamp with time zone      | 
+|  shape_length | double precision              | 
+|  shape_area   | double precision              | 
+
+# incentivetransdevelopdistrict
+
+|     Column    |             Type              | 
+| ------------- | ----------------------------- |
+|  ogc_fid      | integer                       |
+|  wkb_geometry | geometry(MultiPolygon,900914) | 
+|  name         | character varying             | 
+|  ordnum       | character varying             | 
+|  lastupdate   | timestamp with time zone      | 
+|  shape_length | double precision              | 
+|  shape_area   | double precision              | 
+
+# incentiveurbanredevelopment353
+
+|     Column    |             Type              | 
+| ------------- | ----------------------------- |
+|  ogc_fid      | integer                       |
+|  wkb_geometry | geometry(MultiPolygon,900914) | 
+|  projno       | integer                       | 
+|  caseno       | character varying             | 
+|  ord          | integer                       | 
+|  z353         | character varying             | 
+|  location     | character varying             | 
+|  abatement    | character varying             | 
+|  pilots       | character varying             | 
+|  initial_1    | timestamp with time zone      | 
+|  initial_ap   | character varying             | 
+|  current_abmt | character varying             | 
+|  description  | character varying             | 
+|  acres        | double precision              | 
+|  x            | double precision              | 
+|  y            | double precision              | 
+|  lastupdate   | timestamp with time zone      | 
+|  status       | character varying             | 
+|  ordnum       | character varying             | 
+|  shape_length | double precision              | 
+|  shape_area   | double precision              | 
+
+# incentiveurbanrenewal
+
+|     Column    |             Type              | 
+| ------------- | ----------------------------- |
+|  ogc_fid      | integer                       |
+|  wkb_geometry | geometry(MultiPolygon,900914) | 
+|  name         | character varying             | 
+|  ordnum       | character varying             | 
+|  lastupdate   | timestamp with time zone      | 
+|  status       | character varying             | 
+|  shape_length | double precision              | 
+|  shape_area   | double precision              | 
+
+# inspectionareas
+
+|     Column    |             Type              | 
+| ------------- | ----------------------------- |
+|  ogc_fid      | integer                       |
+|  wkb_geometry | geometry(MultiPolygon,900914) | 
+|  nbhid        | integer                       | 
+|  nbhname      | character varying             | 
+|  lastupdate   | timestamp with time zone      | 
+|  shape_length | double precision              | 
+|  shape_area   | double precision              | 
+
+# landmarkkcregister
+
+|     Column    |             Type              | 
+| ------------- | ----------------------------- |
+|  ogc_fid      | integer                       |
+|  wkb_geometry | geometry(MultiPolygon,900914) | 
+|  d_or_s       | character varying             | 
+|  name         | character varying             | 
+|  abbrname     | character varying             | 
+|  cncl_dist    | character varying             | 
+|  address      | character varying             | 
+|  date_list    | character varying             | 
+|  architect    | character varying             | 
+|  date_const   | character varying             | 
+|  case_no      | character varying             | 
+|  status       | character varying             | 
+|  register     | character varying             | 
+|  lastupdate   | timestamp with time zone      | 
+|  shape_length | double precision              | 
+|  shape_area   | double precision              | 
+
+# landmarknationalregister
+
+|       Column      |             Type              | 
+| ----------------- | ----------------------------- |
+|  ogc_fid          | integer                       |
+|  wkb_geometry     | geometry(MultiPolygon,900914) | 
+|  name             | character varying             | 
+|  abbrname         | character varying             | 
+|  cncl_dist        | character varying             | 
+|  address          | character varying             | 
+|  date_list        | timestamp with time zone      | 
+|  architect        | character varying             | 
+|  yearconstruction | character varying             | 
+|  register         | character varying             | 
+|  lastupdate       | timestamp with time zone      | 
+|  shape_length     | double precision              | 
+|  shape_area       | double precision              | 
+
+# landuseplanningareas
+
+|     Column    |             Type              | 
+| ------------- | ----------------------------- |
+|  ogc_fid      | integer                       |
+|  wkb_geometry | geometry(MultiPolygon,900914) | 
+|  id           | integer                       | 
+|  name         | character varying             | 
+|  status       | character varying             | 
+|  resolution   | character varying             | 
+|  date_        | character varying             | 
+|  lastupdate   | timestamp with time zone      | 
+|  shape_length | double precision              | 
+|  shape_area   | double precision              | 
+
+# maintenancedistricts_pw
+
+|     Column    |             Type              | 
+| ------------- | ----------------------------- |
+|  ogc_fid      | integer                       |
+|  wkb_geometry | geometry(MultiPolygon,900914) | 
+|  district     | character varying             | 
+|  lastupdate   | timestamp with time zone      | 
+|  shape_length | double precision              | 
+|  shape_area   | double precision              | 
+
+# minorhomerepairprogramtargets
+
+|     Column    |             Type              | 
+| ------------- | ----------------------------- |
+|  ogc_fid      | integer                       |
+|  wkb_geometry | geometry(MultiPolygon,900914) | 
+|  name         | character varying             | 
+|  lastupdate   | timestamp with time zone      | 
+|  status       | character varying             | 
+|  shape_length | double precision              | 
+|  shape_area   | double precision              | 
+
+# neighborhoodactionplanareas
+
+|      Column     |             Type              | 
+| --------------- | ----------------------------- |
+|  ogc_fid        | integer                       |
+|  wkb_geometry   | geometry(MultiPolygon,900914) | 
+|  actionplanarea | character varying             | 
+|  lastupdate     | timestamp with time zone      | 
+|  shape_length   | double precision              | 
+|  shape_area     | double precision              | 
+
+# neighborhoodcensus
+
+|     Column    |             Type              | 
+| ------------- | ----------------------------- |
+|  ogc_fid      | integer                       |
+|  wkb_geometry | geometry(MultiPolygon,900914) | 
+|  nbhid        | double precision              | 
+|  nbhname      | character varying             | 
+|  rate         | double precision              | 
+|  color        | double precision              | 
+|  x            | double precision              | 
+|  y            | double precision              | 
+|  lastupdate   | timestamp with time zone      | 
+|  shape_length | double precision              | 
+|  shape_area   | double precision              | 
+
+# neighborhoodorganizationsncsd
+
+|      Column     |             Type              | 
+| --------------- | ----------------------------- |
+|  ogc_fid        | integer                       |
+|  wkb_geometry   | geometry(MultiPolygon,900914) | 
+|  organizationid | integer                       | 
+|  datechange     | timestamp with time zone      | 
+|  grouptitle     | character varying             | 
+|  boundn         | character varying             | 
+|  bounds         | character varying             | 
+|  boundw         | character varying             | 
+|  bounde         | character varying             | 
+|  lastupdate     | timestamp with time zone      | 
+|  status         | character varying             | 
+|  grouptype      | character varying             | 
+|  groupid        | integer                       | 
+|  groupwebsite   | character varying             | 
+|  groupdesc      | character varying             | 
+|  shape_length   | double precision              | 
+|  shape_area     | double precision              | 
+
+# parks
+
+|       Column       |             Type              | 
+| ------------------ | ----------------------------- |
+|  ogc_fid           | integer                       |
+|  wkb_geometry      | geometry(MultiPolygon,900914) | 
+|  parktype          | character varying             | 
+|  parkname          | character varying             | 
+|  parklocation      | character varying             | 
+|  bookparkname      | character varying             | 
+|  bookacres         | double precision              | 
+|  bookacrescommment | character varying             | 
+|  bookroadway       | double precision              | 
+|  benefitdistrict   | character varying             | 
+|  region            | character varying             | 
+|  council           | character varying             | 
+|  developed         | integer                       | 
+|  yearacquired      | integer                       | 
+|  inkcmo            | integer                       | 
+|  lastupdate        | timestamp with time zone      | 
+|  shape_length      | double precision              | 
+|  shape_area        | double precision              | 
+
+# pointsofinterest
+
+|     Column    |           Type           | 
+| ------------- | ------------------------ |
+|  ogc_fid      | integer                  |
+|  wkb_geometry | geometry(Point,900914)   | 
+|  category     | character varying        | 
+|  type         | character varying        | 
+|  name         | character varying        | 
+|  location     | character varying        | 
+|  place        | character varying        | 
+|  county       | character varying        | 
+|  x            | double precision         | 
+|  y            | double precision         | 
+|  url          | character varying        | 
+|  lastupdate   | timestamp with time zone | 
+
+# policedistricts
+
+|     Column    |             Type              | 
+| ------------- | ----------------------------- |
+|  ogc_fid      | integer                       |
+|  wkb_geometry | geometry(MultiPolygon,900914) | 
+|  district     | integer                       | 
+|  sector       | integer                       | 
+|  division     | integer                       | 
+|  lastupdate   | timestamp with time zone      | 
+|  shape_length | double precision              | 
+|  shape_area   | double precision              | 
+
+# policedivisions
+
+|     Column    |             Type              | 
+| ------------- | ----------------------------- |
+|  ogc_fid      | integer                       |
+|  wkb_geometry | geometry(MultiPolygon,900914) | 
+|  division     | integer                       | 
+|  divisionname | character varying             | 
+|  lastupdate   | timestamp with time zone      | 
+|  shape_length | double precision              | 
+|  shape_area   | double precision              | 
+
+# policesectors
+
+|     Column    |             Type              | 
+| ------------- | ----------------------------- |
+|  ogc_fid      | integer                       |
+|  wkb_geometry | geometry(MultiPolygon,900914) | 
+|  sector       | integer                       | 
+|  division     | integer                       | 
+|  lastupdate   | timestamp with time zone      | 
+|  shape_length | double precision              | 
+|  shape_area   | double precision              | 
+
+# riverslakes
+
+|     Column    |             Type              | 
+| ------------- | ----------------------------- |
+|  ogc_fid      | integer                       |
+|  wkb_geometry | geometry(MultiPolygon,900914) | 
+|  lastupdate   | timestamp with time zone      | 
+|  shape_length | double precision              | 
+|  shape_area   | double precision              | 
+
+# solidwastecollectionzones
+
+|     Column    |             Type              | 
+| ------------- | ----------------------------- |
+|  ogc_fid      | integer                       |
+|  wkb_geometry | geometry(MultiPolygon,900914) | 
+|  zone         | character varying             | 
+|  lastupdate   | timestamp with time zone      | 
+|  shape_length | double precision              | 
+|  shape_area   | double precision              | 
+
+# spatial_ref_sys
+
+|   Column   |          Type           |
+| ---------- | ----------------------- |
+|  srid      | integer                 |
+|  auth_name | character varying(256)  | 
+|  auth_srid | integer                 | 
+|  srtext    | character varying(2048) | 
+|  proj4text | character varying(2048) | 
+
+# specialreviewdistricts
+
+|     Column    |             Type              | 
+| ------------- | ----------------------------- |
+|  ogc_fid      | integer                       |
+|  wkb_geometry | geometry(MultiPolygon,900914) | 
+|  srd_name     | character varying             | 
+|  ord_no       | character varying             | 
+|  lastupdate   | timestamp with time zone      | 
+|  shape_length | double precision              | 
+|  shape_area   | double precision              | 
+
+# streetimpactfeedistricts
+
+|     Column     |             Type              | 
+| -------------- | ----------------------------- |
+|  ogc_fid       | integer                       |
+|  wkb_geometry  | geometry(MultiPolygon,900914) | 
+|  lastupdate    | timestamp with time zone      | 
+|  impactfeezone | character varying             | 
+|  shape_length  | double precision              | 
+|  shape_area    | double precision              | 
+
+# streetlights
+
+|     Column     |           Type           | 
+| -------------- | ------------------------ |
+|  ogc_fid       | integer                  |
+|  wkb_geometry  | geometry(Point,900914)   | 
+|  map_number    | character varying        | 
+|  pole_material | character varying        | 
+|  pole_type     | character varying        | 
+|  special_notes | character varying        | 
+|  cart_id       | character varying        | 
+|  lastupdate    | timestamp with time zone | 
+
+# swewatershedboundary
+
+|      Column     |             Type              | 
+| --------------- | ----------------------------- |
+|  ogc_fid        | integer                       |
+|  wkb_geometry   | geometry(MultiPolygon,900914) | 
+|  watershed_name | character varying             | 
+|  watershed_area | integer                       | 
+|  lastupdate     | timestamp with time zone      | 
+|  publication    | character varying             | 
+|  shape_length   | double precision              | 
+|  shape_area     | double precision              | 
+
+# vacantparcels
+
+|     Column    |            Type             | 
+| ------------- | --------------------------- |
+|  ogc_fid      | integer                     |
+|  wkb_geometry | geometry(MultiPolygon,4326) | 
+|  kivapin      | character varying           | 
+|  apn          | character varying           | 
+|  address      | character varying           | 
+|  addr         | integer                     | 
+|  fraction     | character varying           | 
+|  prefix       | character varying           | 
+|  street       | character varying           | 
+|  street_type  | character varying           | 
+|  suite        | character varying           | 
+|  own_name     | character varying           | 
+|  own_addr     | character varying           | 
+|  own_city     | character varying           | 
+|  own_state    | character varying           | 
+|  own_zip      | character varying           | 
+|  zoning       | character varying           | 
+|  shape_length | double precision            | 
+|  shape_area   | double precision            | 
+
+# zoning
+
+|        Column       |             Type              | 
+| ------------------- | ----------------------------- |
+|  ogc_fid            | integer                       |
+|  wkb_geometry       | geometry(MultiPolygon,900914) | 
+|  classification     | character varying             | 
+|  landuse            | character varying             | 
+|  ord_no             | character varying             | 
+|  classification_old | character varying             | 
+|  mapped_date        | timestamp with time zone      | 
+|  ord_date           | timestamp with time zone      | 
+|  lastupdate         | timestamp with time zone      | 
+|  classification2    | character varying             | 
+|  classification3    | character varying             | 
+|  classification4    | character varying             | 
+|  classification5    | character varying             | 
+|  classification1    | character varying             | 
+|  shape_length       | double precision              | 
+|  shape_area         | double precision              | 
+
+# zoningoverlaydistricts
+
+|      Column      |             Type              | 
+| ---------------- | ----------------------------- |
+|  ogc_fid         | integer                       |
+|  wkb_geometry    | geometry(MultiPolygon,900914) | 
+|  classification  | character varying             | 
+|  landuse         | character varying             | 
+|  overlaydistrict | character varying             | 
+|  lastupdate      | timestamp with time zone      | 
+|  name            | character varying             | 
+|  ord_no          | character varying             | 
+|  ord_date        | timestamp with time zone      | 
+|  shape_length    | double precision              | 
+|  shape_area      | double precision              | 
 
