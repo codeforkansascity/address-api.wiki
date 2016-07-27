@@ -1,3 +1,17 @@
+# Status
+
+As of 27-Jul-2016 we have loaded the following attributes that are associated with an address
+
+| Layer | Attribute Name | Shape |
+| ----- | --------------- | ----- |
+| Neighborhood Census | `neighborhood_census` | Name of census neighborhood | Avaliable |
+| Police Divisions | `police_division` | Name of division | Avaliable |
+| Incentive Tax Increment Financing | `tif` | Name if tif area | Avaliable |
+| Vacant Parcels   | `vacant_parcel` | 1 indicates it is a vacant parcel, otherwise not a vacant parcel | Not Implementd |
+
+For detailed documentation on the api please visit http://dev-api.codeforkc.org/api-docs/
+
+# Layers in Other.gdb
 ## Annexations
 Layer name: Annexations
 
@@ -37,7 +51,7 @@ select ogc_fid, sq_miles, ordnum, ordacres, acres, annexation_year, effectdate, 
 |        9 |     3.08 | 8674   |        0 |  1971.51 |            1947 | 1/1/1947   |            |              1 |          
 
 
-# areaplanboundaries
+## areaplanboundaries
 
 | Column    |             Type              
 | ------------- | ------------------------------ |
@@ -74,7 +88,7 @@ SELECT name, implement, acres, planurltext, notes from areaplanboundaries limit 
 |  Shoal Creek Valley          |           | 20295.71929274 | Shoal Creek Valley Area Plan Document          | |
 
 
-# capitalprojects
+## capitalprojects
 
 |          Column          |             Type              | 
 | ------------------------ | ----------------------------- |
@@ -108,7 +122,7 @@ SELECT name, implement, acres, planurltext, notes from areaplanboundaries limit 
 |  shape_length            | double precision              | 
 |  shape_area              | double precision              | 
 
-# capitalprojects__attach
+## capitalprojects__attach
 
 |     Column    |       Type        | 
 | ------------- | ----------------- |
@@ -119,7 +133,7 @@ SELECT name, implement, acres, planurltext, notes from areaplanboundaries limit 
 |  data_size    | integer           | 
 |  data         | bytea             | 
 
-# citylimit
+## citylimit
 
 |     Column    |             Type              |  
 | ------------- | ----------------------------- |
@@ -129,7 +143,7 @@ SELECT name, implement, acres, planurltext, notes from areaplanboundaries limit 
 |  shape_length | double precision              | 
 |  shape_area   | double precision              | 
 
-# councildistricts
+## councildistricts
 
 |        Column        |             Type              |
 | -------------------- | ----------------------------- |
@@ -147,7 +161,7 @@ SELECT name, implement, acres, planurltext, notes from areaplanboundaries limit 
 |  shape_length        | double precision              | 
 |  shape_area          | double precision              | 
 
-# councildistricts_2001
+## councildistricts_2001
 
 |     Column    |             Type              | 
 | ------------- | ----------------------------- |
@@ -160,7 +174,7 @@ SELECT name, implement, acres, planurltext, notes from areaplanboundaries limit 
 |  shape_length | double precision              | 
 |  shape_area   | double precision              | 
 
-# councildistricts_2010
+## councildistricts_2010
 
 |     Column    |             Type              | 
 | ------------- | ----------------------------- |
@@ -173,7 +187,7 @@ SELECT name, implement, acres, planurltext, notes from areaplanboundaries limit 
 |  shape_length | double precision              | 
 |  shape_area   | double precision              | 
 
-# countyboundary
+## countyboundary
 
 |     Column    |             Type              |
 | ------------- | ----------------------------- |
@@ -188,7 +202,7 @@ SELECT name, implement, acres, planurltext, notes from areaplanboundaries limit 
 |  shape_length | double precision              | 
 |  shape_area   | double precision              | 
 
-# federalhomeloanbankareas
+## federalhomeloanbankareas
 
 |     Column    |             Type              |
 | ------------- | ----------------------------- | 
@@ -199,7 +213,7 @@ SELECT name, implement, acres, planurltext, notes from areaplanboundaries limit 
 |  shape_length | double precision              | 
 |  shape_area   | double precision              | 
 
-# greenimpactzone
+## greenimpactzone
 
 |     Column    |             Type              | 
 | ------------- | ----------------------------- |
@@ -209,7 +223,7 @@ SELECT name, implement, acres, planurltext, notes from areaplanboundaries limit 
 |  shape_length | double precision              | 
 |  shape_area   | double precision              | 
 
-# incentivecommunityimprove
+## incentivecommunityimprove
 
 |     Column    |             Type              | 
 | ------------- | ----------------------------- |
@@ -222,7 +236,7 @@ SELECT name, implement, acres, planurltext, notes from areaplanboundaries limit 
 |  shape_length | double precision              | 
 |  shape_area   | double precision              | 
 
-# incentiveenterprisezones
+## incentiveenterprisezones
 
 |     Column    |             Type              | 
 | ------------- | ----------------------------- |
@@ -233,7 +247,7 @@ SELECT name, implement, acres, planurltext, notes from areaplanboundaries limit 
 |  shape_length | double precision              | 
 |  shape_area   | double precision              | 
 
-# incentivenbhdimprovedistrict
+## incentivenbhdimprovedistrict
 
 |     Column    |             Type              | 
 | ------------- | ----------------------------- |
@@ -246,7 +260,7 @@ SELECT name, implement, acres, planurltext, notes from areaplanboundaries limit 
 |  shape_length | double precision              | 
 |  shape_area   | double precision              | 
 
-# incentivenbhdimproveprogram
+## incentivenbhdimproveprogram
 
 |     Column    |             Type              | 
 | ------------- | ----------------------------- | 
@@ -258,7 +272,7 @@ SELECT name, implement, acres, planurltext, notes from areaplanboundaries limit 
 |  shape_length | double precision              | 
 |  shape_area   | double precision              | 
 
-# incentiveplannedindustrialexp
+## incentiveplannedindustrialexp
 
 |     Column    |             Type              | 
 | ------------- | ----------------------------- |
@@ -270,7 +284,7 @@ SELECT name, implement, acres, planurltext, notes from areaplanboundaries limit 
 |  shape_length | double precision              | 
 |  shape_area   | double precision              | 
 
-# incentivetaxincrementfinancing
+## incentivetaxincrementfinancing
 
 |     Column    |             Type              | 
 | ------------- | ----------------------------- |
@@ -284,7 +298,7 @@ SELECT name, implement, acres, planurltext, notes from areaplanboundaries limit 
 |  shape_length | double precision              | 
 |  shape_area   | double precision              | 
 
-# incentivetransdevelopdistrict
+## incentivetransdevelopdistrict
 
 |     Column    |             Type              | 
 | ------------- | ----------------------------- |
@@ -296,7 +310,7 @@ SELECT name, implement, acres, planurltext, notes from areaplanboundaries limit 
 |  shape_length | double precision              | 
 |  shape_area   | double precision              | 
 
-# incentiveurbanredevelopment353
+## incentiveurbanredevelopment353
 
 |     Column    |             Type              | 
 | ------------- | ----------------------------- |
@@ -322,7 +336,7 @@ SELECT name, implement, acres, planurltext, notes from areaplanboundaries limit 
 |  shape_length | double precision              | 
 |  shape_area   | double precision              | 
 
-# incentiveurbanrenewal
+## incentiveurbanrenewal
 
 |     Column    |             Type              | 
 | ------------- | ----------------------------- |
@@ -335,7 +349,7 @@ SELECT name, implement, acres, planurltext, notes from areaplanboundaries limit 
 |  shape_length | double precision              | 
 |  shape_area   | double precision              | 
 
-# inspectionareas
+## inspectionareas
 
 |     Column    |             Type              | 
 | ------------- | ----------------------------- |
@@ -347,7 +361,7 @@ SELECT name, implement, acres, planurltext, notes from areaplanboundaries limit 
 |  shape_length | double precision              | 
 |  shape_area   | double precision              | 
 
-# landmarkkcregister
+## landmarkkcregister
 
 |     Column    |             Type              | 
 | ------------- | ----------------------------- |
@@ -368,7 +382,7 @@ SELECT name, implement, acres, planurltext, notes from areaplanboundaries limit 
 |  shape_length | double precision              | 
 |  shape_area   | double precision              | 
 
-# landmarknationalregister
+## landmarknationalregister
 
 |       Column      |             Type              | 
 | ----------------- | ----------------------------- |
@@ -386,7 +400,7 @@ SELECT name, implement, acres, planurltext, notes from areaplanboundaries limit 
 |  shape_length     | double precision              | 
 |  shape_area       | double precision              | 
 
-# landuseplanningareas
+## landuseplanningareas
 
 |     Column    |             Type              | 
 | ------------- | ----------------------------- |
@@ -401,7 +415,7 @@ SELECT name, implement, acres, planurltext, notes from areaplanboundaries limit 
 |  shape_length | double precision              | 
 |  shape_area   | double precision              | 
 
-# maintenancedistricts_pw
+## maintenancedistricts_pw
 
 |     Column    |             Type              | 
 | ------------- | ----------------------------- |
@@ -412,7 +426,7 @@ SELECT name, implement, acres, planurltext, notes from areaplanboundaries limit 
 |  shape_length | double precision              | 
 |  shape_area   | double precision              | 
 
-# minorhomerepairprogramtargets
+## minorhomerepairprogramtargets
 
 |     Column    |             Type              | 
 | ------------- | ----------------------------- |
@@ -424,7 +438,7 @@ SELECT name, implement, acres, planurltext, notes from areaplanboundaries limit 
 |  shape_length | double precision              | 
 |  shape_area   | double precision              | 
 
-# neighborhoodactionplanareas
+## neighborhoodactionplanareas
 
 |      Column     |             Type              | 
 | --------------- | ----------------------------- |
@@ -435,7 +449,7 @@ SELECT name, implement, acres, planurltext, notes from areaplanboundaries limit 
 |  shape_length   | double precision              | 
 |  shape_area     | double precision              | 
 
-# neighborhoodcensus
+## neighborhoodcensus
 
 |     Column    |             Type              | 
 | ------------- | ----------------------------- |
@@ -451,7 +465,7 @@ SELECT name, implement, acres, planurltext, notes from areaplanboundaries limit 
 |  shape_length | double precision              | 
 |  shape_area   | double precision              | 
 
-# neighborhoodorganizationsncsd
+## neighborhoodorganizationsncsd
 
 |      Column     |             Type              | 
 | --------------- | ----------------------------- |
@@ -473,7 +487,7 @@ SELECT name, implement, acres, planurltext, notes from areaplanboundaries limit 
 |  shape_length   | double precision              | 
 |  shape_area     | double precision              | 
 
-# parks
+## parks
 
 |       Column       |             Type              | 
 | ------------------ | ----------------------------- |
@@ -496,7 +510,7 @@ SELECT name, implement, acres, planurltext, notes from areaplanboundaries limit 
 |  shape_length      | double precision              | 
 |  shape_area        | double precision              | 
 
-# pointsofinterest
+## pointsofinterest
 
 |     Column    |           Type           | 
 | ------------- | ------------------------ |
@@ -513,7 +527,7 @@ SELECT name, implement, acres, planurltext, notes from areaplanboundaries limit 
 |  url          | character varying        | 
 |  lastupdate   | timestamp with time zone | 
 
-# policedistricts
+## policedistricts
 
 |     Column    |             Type              | 
 | ------------- | ----------------------------- |
@@ -526,7 +540,7 @@ SELECT name, implement, acres, planurltext, notes from areaplanboundaries limit 
 |  shape_length | double precision              | 
 |  shape_area   | double precision              | 
 
-# policedivisions
+## policedivisions
 
 |     Column    |             Type              | 
 | ------------- | ----------------------------- |
@@ -538,7 +552,7 @@ SELECT name, implement, acres, planurltext, notes from areaplanboundaries limit 
 |  shape_length | double precision              | 
 |  shape_area   | double precision              | 
 
-# policesectors
+## policesectors
 
 |     Column    |             Type              | 
 | ------------- | ----------------------------- |
@@ -550,7 +564,7 @@ SELECT name, implement, acres, planurltext, notes from areaplanboundaries limit 
 |  shape_length | double precision              | 
 |  shape_area   | double precision              | 
 
-# riverslakes
+## riverslakes
 
 |     Column    |             Type              | 
 | ------------- | ----------------------------- |
@@ -560,7 +574,7 @@ SELECT name, implement, acres, planurltext, notes from areaplanboundaries limit 
 |  shape_length | double precision              | 
 |  shape_area   | double precision              | 
 
-# solidwastecollectionzones
+## solidwastecollectionzones
 
 |     Column    |             Type              | 
 | ------------- | ----------------------------- |
@@ -571,7 +585,7 @@ SELECT name, implement, acres, planurltext, notes from areaplanboundaries limit 
 |  shape_length | double precision              | 
 |  shape_area   | double precision              | 
 
-# spatial_ref_sys
+## spatial_ref_sys
 
 |   Column   |          Type           |
 | ---------- | ----------------------- |
@@ -581,7 +595,7 @@ SELECT name, implement, acres, planurltext, notes from areaplanboundaries limit 
 |  srtext    | character varying(2048) | 
 |  proj4text | character varying(2048) | 
 
-# specialreviewdistricts
+## specialreviewdistricts
 
 |     Column    |             Type              | 
 | ------------- | ----------------------------- |
@@ -593,7 +607,7 @@ SELECT name, implement, acres, planurltext, notes from areaplanboundaries limit 
 |  shape_length | double precision              | 
 |  shape_area   | double precision              | 
 
-# streetimpactfeedistricts
+## streetimpactfeedistricts
 
 |     Column     |             Type              | 
 | -------------- | ----------------------------- |
@@ -604,7 +618,7 @@ SELECT name, implement, acres, planurltext, notes from areaplanboundaries limit 
 |  shape_length  | double precision              | 
 |  shape_area    | double precision              | 
 
-# streetlights
+## streetlights
 
 |     Column     |           Type           | 
 | -------------- | ------------------------ |
@@ -617,7 +631,7 @@ SELECT name, implement, acres, planurltext, notes from areaplanboundaries limit 
 |  cart_id       | character varying        | 
 |  lastupdate    | timestamp with time zone | 
 
-# swewatershedboundary
+## swewatershedboundary
 
 |      Column     |             Type              | 
 | --------------- | ----------------------------- |
@@ -630,7 +644,7 @@ SELECT name, implement, acres, planurltext, notes from areaplanboundaries limit 
 |  shape_length   | double precision              | 
 |  shape_area     | double precision              | 
 
-# vacantparcels
+## vacantparcels
 
 |     Column    |            Type             | 
 | ------------- | --------------------------- |
@@ -654,7 +668,7 @@ SELECT name, implement, acres, planurltext, notes from areaplanboundaries limit 
 |  shape_length | double precision            | 
 |  shape_area   | double precision            | 
 
-# zoning
+## zoning
 
 |        Column       |             Type              | 
 | ------------------- | ----------------------------- |
@@ -675,7 +689,7 @@ SELECT name, implement, acres, planurltext, notes from areaplanboundaries limit 
 |  shape_length       | double precision              | 
 |  shape_area         | double precision              | 
 
-# zoningoverlaydistricts
+## zoningoverlaydistricts
 
 |      Column      |             Type              | 
 | ---------------- | ----------------------------- |
