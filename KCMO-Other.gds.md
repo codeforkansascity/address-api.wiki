@@ -1,4 +1,56 @@
 ## Annexations
+
+
+# capitalprojects
+
+| ------------------------ | ----------------------------- |
+|          Column          |             Type              |
+| ------------------------ | ----------------------------- |
+|  ogc_fid                 | integer                       |
+|  wkb_geometry            | geometry(MultiPolygon,900914) |
+|  project_id              | character varying             |
+|  status                  | character varying             | =
+|  construction_start      | timestamp with time zone      | =
+|  current_phase           | character varying             | =
+|  owning_department       | character varying             | =
+|  address                 | character varying             |
+|  city                    | character varying             |
+|  state                   | character varying             |
+|  zip_code                | character varying             |
+|  contact                 | character varying             | =
+|  contact_email           | character varying             |
+|  contact_phone           | character varying             |
+|  substantial_completion  | timestamp with time zone      |
+|  constructing_department | character varying             |
+|  jurisdiction            | character varying             | =
+|  total_budget            | integer                       | =
+|  percent_complete        | integer                       |
+|  lastupdate              | timestamp with time zone      |
+|  display                 | character varying             |
+|  project_name            | character varying             |
+|  project_status          | character varying             |
+|  budget_source           | character varying             |
+|  project_scope           | character varying             |
+|  council_district        | character varying             |
+|  type                    | character varying             |
+|  shape_length            | double precision              |
+|  shape_area              | double precision              |
+
+# capitalprojects__attach
+
+| ------------- | ----------------- |
+|     Column    |       Type        |
+| ------------- | ----------------- |
+|  ogc_fid      | integer           |
+|  rel_objectid | integer           |
+|  content_type | character varying |
+|  att_name     | character varying |
+|  data_size    | integer           |
+|  data         | bytea             |
+
+
+
+
 Layer name: Annexations
 
 Geometry: Multi Polygon
