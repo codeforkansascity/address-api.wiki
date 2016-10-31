@@ -16,6 +16,18 @@ LEFT JOIN county_address_data cd ON cd.id = k.county_address_id
 It is used by the function `Address::get_attributes($address_id)` which is called by most of the API's that return a single
 property.  See `webroot/index.php` function `get_address_attributes()`.
 
-`address_keys` is the glue of the database.
+![address_api database doc for v0](http://address-api.codeforkc.org/images/database_v0_address_api.png)
+
+As you can see `address_keys` is the glue of the database being in the center of things.
+
+Comments on design:
+
+* The `county_address_data` and `county_address_attributes` should of been one table.
+  Early on this was some discussion of what is an attribute and what is data....
+* To add a new attribute we have to add the attribute to the city or county table.
+* To help identify the *source* of the data we have created the the city, county, and census tables, which is poor.
+* Please list more
+
+
 
 
