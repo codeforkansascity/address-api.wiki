@@ -16,5 +16,6 @@ LEFT JOIN county_address_data cd ON cd.id = k.county_address_id
 It is used by the function `Address::get_attributes($address_id)` which is called by most of the API's that return a single
 property.  See `webroot/index.php` function `get_address_attributes()`.
 
+`address_keys` is the glue of the database.
 
 
